@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omar Alfaqieh — My AI Toolkit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="eyebrow">Discovery Piscine &middot; Agentic 4x0</p>
+            <p class="owner-name">Omar Alfaqieh</p>
+            <h1 class="dashboard-title">My AI Toolkit</h1>
+            <p class="tagline">A local suite of spec-driven AI agents that proofreads my English light novel drafts and unpacks tricky Jetpack Compose and Kotlin concepts.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="skills-section">
+            <div class="section-heading">
+                <h2 class="section-title">SKILLS.md Collection</h2>
+                <span class="section-meta">6 specifications</span>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <span class="skill-origin">Earlier Project</span>
+                    <h3 class="skill-name">Journalist</h3>
+                    <p class="skill-desc">Turns raw facts and notes into concise, structured press briefings.</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-origin">Earlier Project</span>
+                    <h3 class="skill-name">HR Recruiter</h3>
+                    <p class="skill-desc">Drafts clear, consistent job postings aligned to role requirements.</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-origin">Earlier Project</span>
+                    <h3 class="skill-name">Communications</h3>
+                    <p class="skill-desc">Shapes internal and public announcements in a cohesive team voice.</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-origin">Earlier Project</span>
+                    <h3 class="skill-name">Sales</h3>
+                    <p class="skill-desc">Generates tailored outreach emails grounded in customer context.</p>
+                </article>
+                <article class="skill-card skill-card-tool1">
+                    <span class="skill-origin">Personal &middot; task_01.md</span>
+                    <h3 class="skill-name">Light Novel Grammar &amp; Spelling Editor</h3>
+                    <p class="skill-desc">Fixes grammar, spelling, punctuation, and tense errors without rewriting my voice or fantasy terms.</p>
+                </article>
+                <article class="skill-card skill-card-tool2">
+                    <span class="skill-origin">Personal &middot; task_02.md</span>
+                    <h3 class="skill-name">Jetpack Compose &amp; Kotlin Explainer</h3>
+                    <p class="skill-desc">Explains modern Compose APIs and Kotlin snippets with idiomatic Android code and pitfalls.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="tools-section">
+            <div class="section-heading">
+                <h2 class="section-title">Live Tool Outputs</h2>
+                <span class="section-meta">Run ./tool_01.py &amp; ./tool_02.py</span>
+            </div>
+            <div class="tools-grid">
+
+                <article class="tool-card" id="tool-01">
+                    <div class="tool-card-top">
+                        <div class="tool-header">
+                            <span class="tool-number">Tool 01</span>
+                            <h3 class="tool-name">Light Novel Grammar &amp; Spelling Editor</h3>
+                        </div>
+                        <p class="tool-description">Cleans up raw English light novel excerpts into a paste-ready correction plus up to 8 key fixes while preserving dialogue style and invented lore.</p>
+                    </div>
+                    <div class="tool-output">
+                        <!-- TOOL_01_OUTPUT_START -->
+                        <h3>Corrected Text</h3>
+                        <p>Valen walked into the old tavern at Solmire just as the heavy storm started to roar outside. He shook the rain from his silver cloak and looked around the dimly lit room, his hand resting near the hilt of his Aetherblade. There weren't many travelers left tonight, only a tired barkeep cleaning glasses and a hooded girl sitting in the quiet corner.</p>
+                        <p>She stared straight at him without blinking. "You're late," she whispered, tapping a cracked brass lantern sitting beside her map. "The north gate closes before midnight, and if we don't leave soon, the Shadow Hounds will find our trail before sunrise."</p>
+                        <p>Valen sighed and pulled out a wooden chair across from her. He knew she was right, even if he didn't like her impatient tone. "The bridge near the valley was washed away by the flood," he explained calmly. "It's a miracle I even made it past the guards without them noticing the seal."</p>
+                        <p>For a moment neither of them spoke, only the crackling fire filling their silence. Finally, the girl rolled up her parchment, tucked it under her arm, and stood up with a sharp grin. "Good. Then we definitely take the ruin road."</p>
+                        <h3>Key Fixes</h3>
+                        <ul>
+                            <li><code>walk</code> → <code>walked</code> (past tense consistency)</li>
+                            <li><code>start</code> → <code>started</code> (past tense consistency)</li>
+                            <li><code>cloke</code> → <code>cloak</code> (spelling)</li>
+                            <li><code>wasnt</code> → <code>wasn't</code> (apostrophe)</li>
+                            <li><code>travlers</code> → <code>travelers</code> (spelling)</li>
+                            <li><code>stare</code> → <code>stared</code> (verb tense)</li>
+                            <li><code>Your</code> → <code>You're</code> (contraction)</li>
+                            <li><code>whisperd</code> → <code>whispered</code> (spelling)</li>
+                        </ul>
+                        <!-- TOOL_01_OUTPUT_END -->
+                    </div>
+                </article>
+
+                <article class="tool-card" id="tool-02">
+                    <div class="tool-card-top">
+                        <div class="tool-header">
+                            <span class="tool-number">Tool 02</span>
+                            <h3 class="tool-name">Jetpack Compose &amp; Kotlin Explainer</h3>
+                        </div>
+                        <p class="tool-description">Breaks down Compose concepts, state management rules, or pasted Kotlin snippets into concise explanations, code examples, and common pitfalls.</p>
+                    </div>
+                    <div class="tool-output">
+                        <!-- TOOL_02_OUTPUT_START -->
+                        <h3>What It Is</h3>
+                        <p><code>Box</code> is a simple layout composable that stacks its children on top of each other, aligning each child within the same rectangular space (similar to a FrameLayout in the View system).</p>
+                        <h3>How It Works</h3>
+                        <ul>
+                            <li>The first child is drawn first; subsequent children are drawn <strong>on top</strong>, so later children can overlay earlier ones.</li>
+                            <li>Each child can specify an <code>Alignment</code> (e.g., <code>Alignment.Center</code>, <code>Alignment.TopEnd</code>) via the <code>Modifier.align()</code> modifier to control where it sits inside the Box.</li>
+                            <li><code>Box</code> respects its own size constraints (from <code>Modifier.size</code>, <code>fillMaxSize</code>, etc.) and measures children accordingly, allowing them to be larger, smaller, or match‑parent.</li>
+                            <li>Because it’s a composable, any state change that affects a child’s size, alignment, or visibility triggers <strong>recomposition</strong> of only the affected parts, not the whole screen.</li>
+                        </ul>
+                        <h3>Compose Example</h3>
+                        <pre><code class="language-kotlin">@Composable
+fun ProfileHeader(
+    avatarUrl: String,
+    userName: String,
+    onEditClick: () -&gt; Unit
+) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(200.dp)
+            .background(MaterialTheme.colorScheme.primary)
+    ) {
+        // Background image
+        Image(
+            painter = rememberAsyncImagePainter(avatarUrl),
+            contentDescription = null,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier
+                .size(120.dp)
+                .align(Alignment.BottomStart)
+                .clip(CircleShape)
+                .border(2.dp, Color.White, CircleShape)
+        )
+
+        // User name overlay
+        Text(
+            text = userName,
+            style = MaterialTheme.typography.titleLarge,
+            color = Color.White,
+            modifier = Modifier
+                .align(Alignment.BottomStart)
+                .padding(start = 140.dp, bottom = 16.dp)
+        )
+
+        // Edit button on top‑right
+        IconButton(
+            onClick = onEditClick,
+            modifier = Modifier.align(Alignment.TopEnd)
+        ) {
+            Icon(
+                imageVector = Icons.Default.Edit,
+                contentDescription = "Edit profile",
+                tint = Color.White
+            )
+        }
+    }
+}</code></pre>
+                        <h3>Common Pitfall</h3>
+                        <p>Placing a <code>Modifier.fillMaxSize()</code> on a child inside a <code>Box</code> will make that child cover the entire box, unintentionally obscuring other overlayed children; use <code>align</code> or size modifiers instead.</p>
+                        <!-- TOOL_02_OUTPUT_END -->
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Omar Alfaqieh &middot; Agentic 4x0 &mdash; Make It Yours &middot; 42 Amman</p>
+    </footer>
+
+</body>
+</html>
